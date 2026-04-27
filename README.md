@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔐 CyberSec Login Demo
 
 ## 📌 Overview
@@ -26,3 +27,6 @@ This project highlights why authentication must be handled securely on the serve
 - Implement password hashing
 - Move authentication to backend (Node.js)
 - Add proper session handling
+=======
+# Login_Demo
+>>>>>>> 65f8a074fe91f2846e9e60d7ea05834b46ad87f7
